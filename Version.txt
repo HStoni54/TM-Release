@@ -1,8 +1,9 @@
-4.6.1.5
-Version 4.6.1.5
+4.6.1.6
+Version 4.6.1.6
 Neuerungen
 1. Neuer Menüpunkt Modellscanner
 2. Bugfixe und Programm- und Datenupdates
 3. Bugfix Modellscanner
 4. Optimierung Modellscanner (Ressorcen entpacken nicht mehr notwendig)
 5. Bugfix Modellscanner
+6. Weeitere Bugfixe und Programmupdates
